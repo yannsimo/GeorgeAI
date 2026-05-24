@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(head:*)",
+      "PowerShell(Get-ChildItem *)",
+      "Bash(npm -v)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(Remove-Item \"C:\\\\Users\\\\PC\\\\PycharmProjects\\\\tests\\\\loyer-bot-v2-complet\\\\website\\\\src\\\\App.css\" -ErrorAction SilentlyContinue)",
+      "Bash(Write-Host \"done\")",
+      "Bash(Get-ChildItem C:\\\\Users\\\\PC\\\\PycharmProjects\\\\tests\\\\loyer-bot-v2-complet *222222)",
+      "PowerShell(& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" repo create GeorgeAI --public --description \"George IA - Agent immobilier virtuel\" --source \"C:\\\\Users\\\\PC\\\\PycharmProjects\\\\tests\\\\loyer-bot-v2-complet\" --remote origin --push)"
+    ]
+  }
+}
